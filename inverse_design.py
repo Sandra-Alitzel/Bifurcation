@@ -24,15 +24,21 @@ def design_stream(D, init_unit, iters=120, lr=0.05, tol=15.0):
     """Generador: en cada iteracion produce dict(it, theta[B,14], zone[B], P (lista), err[B], loss[B], done[B], eq (lista)).
     Los inicios que ya cumplen (|P|=|D| y error <= tol) se congelan."""
     B = len(init_unit); w = torch.tensor(w_from_unit(np.asarray(init_unit, float)), requires_grad=True); opt = torch.optim.Adam([w], lr)
-    done = np.zeros(B, bool); first = np.full(B, -1)
+    done = np.zeros(B, bool); first = np.full(B, -1); best_err = np.full(B, np.inf); best_theta = None
     for it in range(iters+1):
         theta = theta_from_w(w); r = sim.analyze_batch(theta.detach().numpy()); tot = 0.0; P = []; err = np.zeros(B); loss = np.zeros(B)
         for b in range(B):
             l, info = bif_cost(theta[b], r["eq"][b], D); tot = tot+l*(0.0 if done[b] else 1.0); P.append(info["P"]); err[b] = match_error(info["P"], D); loss[b] = float(l)
             if err[b] <= tol and not done[b]: done[b] = True; first[b] = it
-        yield dict(it=it, theta=theta.detach().numpy().copy(), zone=r["zone"].copy(), P=P, err=err, loss=loss, done=done.copy(), first=first.copy(), eq=r["eq"])
+        th_np = theta.detach().numpy().copy()
+        if best_theta is None: best_theta = th_np.copy()
+        for b in range(B):
+            if err[b] < best_err[b]: best_err[b] = err[b]; best_theta[b] = th_np[b]    # theta del mejor/primer exito (no se pierde si luego deriva)
+        bt = np.where(np.isfinite(best_err)[:, None], best_theta, th_np)
+        yield dict(it=it, best_theta=bt, theta=th_np, zone=r["zone"].copy(), P=P, err=err, loss=loss, done=done.copy(), first=first.copy(), eq=r["eq"])
         if it == iters or done.all(): break
-        opt.zero_grad(); tot.backward(); w.grad = torch.nan_to_num(w.grad); opt.step()
+        w_prev = w.detach().clone(); opt.zero_grad(); tot.backward(); w.grad = torch.nan_to_num(w.grad); opt.step()
+        with torch.no_grad(): w[torch.tensor(done)] = w_prev[torch.tensor(done)]       # congelar: el momentum de Adam no mueve los que ya cumplen
 
 def design(D, init_unit, **kw):
     last = None; hist = []

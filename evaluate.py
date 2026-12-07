@@ -7,20 +7,34 @@ Uso: python evaluate.py"""
 import json, numpy as np, torch, matplotlib; matplotlib.use("Agg"); import matplotlib.pyplot as plt
 from sklearn.neighbors import KNeighborsClassifier; from sklearn.linear_model import Ridge; from scipy.stats import spearmanr
 import torch.nn.functional as F
-from atlas_api import *; from plotting import plot_diagram
+from atlas_api import *; from plotting import plot_diagram; import sim; from stats_utils import wilson, boot_ci
 A = AtlasAPI(); rng = np.random.default_rng(0); R = {}; v = A.val; mu = A.mu
 NAMES = {"E": "Equilibrio", "I": "Isola", "H": "Hongo", "M": "Multiest.", "N": "Otro"}; COL = {"E": "#999", "I": "#2ca02c", "H": "#d62728", "M": "#9467bd", "N": "#ff7f0e"}
 zp, wp = A.predict_from_z(mu[v]); R["val_zone_acc"] = float((zp.argmax(1) == A.Z[v]).mean()); th = A.theta_from_z(mu[v]); R["val_theta_R2"] = float(1-((th-A.U[v])**2).mean()/A.U[v].var(0).mean())
 vi = np.nonzero(v)[0][:1000]; e = F.normalize(torch.tensor(A.encode_theta(A.U[vi])), dim=1); mm = F.normalize(torch.tensor(mu[vi]), dim=1); S = (e@mm.T).numpy(); rk = (-S).argsort(1)
-R["retrieval_theta_a_diagrama_acc@1"] = float((rk[:, 0] == np.arange(len(vi))).mean()); R["retrieval_acc@5"] = float((rk[:, :5] == np.arange(len(vi))[:, None]).any(1).mean())
+h1 = (rk[:, 0] == np.arange(len(vi))); h5 = (rk[:, :5] == np.arange(len(vi))[:, None]).any(1)
+R["retrieval_theta_a_diagrama_acc@1"] = float(h1.mean()); R["retrieval_acc@1_ic95"] = wilson(int(h1.sum()), len(h1)); R["retrieval_acc@5"] = float(h5.mean()); R["retrieval_acc@5_ic95"] = wilson(int(h5.sum()), len(h5))
+R["val_zone_acc_ic95"] = wilson(int((zp.argmax(1) == A.Z[v]).sum()), int(v.sum()))
 kn = KNeighborsClassifier(10).fit(mu[~v], A.Z[~v]); R["knn10_pureza_zona_val"] = float((kn.predict(mu[v]) == A.Z[v]).mean())
 R["knn10_por_zona"] = {NAMES[z]: float((kn.predict(mu[v & (A.Z == k)]) == k).mean()) for k, z in enumerate(ZONES) if (v & (A.Z == k)).any()}
+# R2(theta) es una metrica enganosa (no identificabilidad: muchos theta -> mismo diagrama). Metrica funcional: ¿el theta decodificado REPRODUCE el diagrama (zona y ubicaciones de bifurcacion) segun tu clasificador?
+R["reproduccion_de_diagrama"] = {}
+for k_, zn_ in [(ZIDX["E"], "Equilibrio"), (ZIDX["I"], "Isola"), (ZIDX["H"], "Hongo"), (ZIDX["M"], "Multiest.")]:
+    ix = np.nonzero(v & (A.Z == k_))[0][:200]
+    if len(ix) < 5: continue
+    rr = sim.analyze_batch(to_theta(np.clip(A.theta_from_z(mu[ix]), 0, 1))); zok = rr["zone"] == A.Z[ix]; errs = []; cnt = []
+    for sp_t, sp_r in zip(A.SP[ix], rr["spec"]):
+        Dt = sp_t[sp_t >= 0]*EPS_MAX; Dr = sp_r[sp_r >= 0]*EPS_MAX; cnt.append(len(Dt) == len(Dr))
+        if len(Dt) == len(Dr) and len(Dt): errs.append(np.abs(np.sort(Dt)-np.sort(Dr)).max())
+    R["reproduccion_de_diagrama"][zn_] = dict(n=len(ix), misma_zona=float(zok.mean()), misma_zona_ic95=wilson(int(zok.sum()), len(ix)), mismo_numero_de_bifurcaciones=float(np.mean(cnt)),
+        error_mediano_ubicacion_eps=(float(np.median(errs)) if errs else None), frac_dentro_de_15eps=(float(np.mean(np.array(errs) <= 15)) if errs else None))
 # caminos H -> I
-hi = np.nonzero((A.Z == ZIDX["H"]) & v)[0]; ii = np.nonzero((A.Z == ZIDX["I"]) & v)[0]; P = 60; a = rng.choice(hi, P); b = rng.choice(ii, P); T = 21
+hi = np.nonzero((A.Z == ZIDX["H"]) & v)[0]; ii = np.nonzero((A.Z == ZIDX["I"]) & v)[0]; P = 200; a = rng.choice(hi, P); b = rng.choice(ii, P); T = 21
 lat = np.stack([np.clip(A.theta_from_z(A.interpolate(mu[x], mu[y], T)), 0, 1) for x, y in zip(a, b)]); lin = np.stack([np.linspace(A.U[x], A.U[y], T) for x, y in zip(a, b)])
 zl = A.validate(lat.reshape(-1, 14))[0].reshape(P, T); zc = A.validate(lin.reshape(-1, 14))[0].reshape(P, T)
 sw = lambda z: (z[:, 1:] != z[:, :-1]).sum(1)
-R["caminos_H_a_I"] = dict(cambios_de_zona_latente=float(sw(zl).mean()), cambios_de_zona_recta_theta=float(sw(zc).mean()), terminan_en_I_latente=float((zl[:, -1] == ZIDX["I"]).mean()), terminan_en_I_recta=float((zc[:, -1] == ZIDX["I"]).mean()),
+dif = sw(zl)-sw(zc); R["caminos_H_a_I_diferencia_cambios_latente_menos_recta"] = dict(media=float(dif.mean()), ic95=boot_ci(dif), nota="<0: el latente cruza menos fronteras que la recta en theta; IC que contiene 0 = sin evidencia de diferencia")
+R["caminos_H_a_I"] = dict(n_caminos=P, cambios_de_zona_latente=float(sw(zl).mean()), cambios_de_zona_recta_theta=float(sw(zc).mean()), terminan_en_I_latente=float((zl[:, -1] == ZIDX["I"]).mean()), terminan_en_I_recta=float((zc[:, -1] == ZIDX["I"]).mean()),
     pasan_por_M_o_N_latente=float(np.isin(zl, [ZIDX["M"], ZIDX["N"]]).any(1).mean()), pasan_por_M_o_N_recta=float(np.isin(zc, [ZIDX["M"], ZIDX["N"]]).any(1).mean()))
 # direcciones lineales
 im = (A.Z == ZIDX["I"]); hm = (A.Z == ZIDX["H"])

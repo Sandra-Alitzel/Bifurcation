@@ -27,7 +27,7 @@ Sin `atlas.pt` la app avisa y las pestañas del modelo no funcionan.
 | train.py 60 épocas | T4 GPU | ~3–8 min |
 | train.py 60 épocas | CPU 2 núcleos | ~30–40 min (medido: ~0.21 s/iter, ~32 s/época) |
 | evaluate.py | CPU | pocos min |
-| evaluate_inverse.py 10 6 100 | CPU | ~20–30 min (opcional) |
+| evaluate_inverse.py --tareas 30 | CPU | ~20–30 min (opcional) |
 Sesión Colab completa: ≈ 45–90 min.
 
 ## Limitaciones conocidas (leer)
@@ -38,3 +38,11 @@ Sesión Colab completa: ≈ 45–90 min.
 - Aproximaciones frente a Dalchau: Ψ se evalúa en puntos de la curva muestreada (paso ε=10) y no incluye el término de Leibniz de deformación del dominio.
 - El multi-start aleatorio es débil en pruebas pequeñas (≈0–30 % de éxito; lr 0.05, ~120–200 iteraciones fue lo mejor). La ventaja de la propuesta latente está **sin medir** hasta entrenar.
 - InfoNCE tiene falsos negativos (θ distintos con diagrama casi igual). No probado en CUDA.
+
+## Evaluación (v2)
+- **Métrica única de diseño inverso:** el θ final de cada método se valida con tu clasificador (mismo nº de bifurcaciones y error ≤ 15 ε). Se reporta aparte el criterio interno del optimizador.
+- **Estadística:** IC de Wilson 95 %, prueba de signos apareada, subconjuntos *todas / consistentes / lejanas* (auditoría de fuga: tareas lejos de todo θ de entrenamiento). Tareas solo de validación.
+- **Reproducción de diagrama** (`evaluate.py`): en lugar de R²(θ) (no identificable), mide si el θ decodificado reproduce zona y ubicaciones de bifurcación según el clasificador.
+- Caminos H→I con 200 pares y IC bootstrap de la diferencia latente−recta.
+- `inverse_design.py`: se guarda el θ del primer éxito y el momentum de Adam ya no mueve los inicios congelados.
+- Multiestabilidad sigue siendo la zona más difícil (el buscador de pliegues es el eslabón débil); el JSON reporta cuántas tareas son consistentes.
