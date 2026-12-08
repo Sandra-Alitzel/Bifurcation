@@ -46,3 +46,8 @@ Sesión Colab completa: ≈ 45–90 min.
 - Caminos H→I con 200 pares y IC bootstrap de la diferencia latente−recta.
 - `inverse_design.py`: se guarda el θ del primer éxito y el momentum de Adam ya no mueve los inicios congelados.
 - Multiestabilidad sigue siendo la zona más difícil (el buscador de pliegues es el eslabón débil); el JSON reporta cuántas tareas son consistentes.
+
+## Robustez en Colab (v3)
+- `train.py --require-gpu` aborta si no hay CUDA; el notebook también lo comprueba en la celda 1.
+- Reanudable: `build_dataset.py` (por rondas, `dataset_partial.npz`), `train.py` (cada 2 épocas, `train_ckpt.pt`), `evaluate_inverse.py` (por tarea, `inverse_tasks.jsonl`). `--fresh` ignora el parcial.
+- Preprocesado único `model.smooth_diagram` en entrenamiento e inferencia (corrige un desajuste que degradaba `evaluate.py`).

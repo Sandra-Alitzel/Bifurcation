@@ -30,3 +30,9 @@ class Atlas(nn.Module):
 def spec_features(spec):
     """spec [B,6] (eps/1500, -1 = vacio) -> [B,12] = (valores, mascara)."""
     mask = (spec >= 0).float(); return torch.cat([spec.clamp_min(0)*mask, mask], 1)
+
+_K = (torch.tensor([[1., 2, 1], [2, 4, 2], [1, 2, 1]])/16)[None, None].repeat(2, 1, 1, 1)
+def smooth_diagram(x):
+    """Preprocesado UNICO de diagramas (entrenamiento e inferencia): suavizado 3x3 de la imagen binaria. x: [N,2,64,64] float."""
+    x = torch.as_tensor(x, dtype=torch.float32)
+    return torch.cat([torch.clamp(F.conv2d(x[i:i+2000], _K, padding=1, groups=2)*4, 0, 1) for i in range(0, len(x), 2000)])

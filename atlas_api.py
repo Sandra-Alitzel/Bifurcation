@@ -12,7 +12,7 @@ class AtlasAPI:
         D=np.load(data); s.U=D["u"]; s.Z=D["zone"]; s.W=D["width"]; s.X=D["diagram"]
         s.NK=D["neck"]; s.SP=D["spec"]; val=D["val"].astype(bool); s.val=val
         with torch.no_grad():
-            s.mu=np.concatenate([s.m.encode(torch.tensor(s.X[i:i+1000],dtype=torch.float32))[0].numpy() for i in range(0,len(s.X),1000)])
+            s.mu=np.concatenate([s.m.encode(smooth_diagram(s.X[i:i+1000]))[0].numpy() for i in range(0,len(s.X),1000)])
         s.gmm={}
         for k in range(5):
             tr=s.mu[(s.Z==k)&~val]
