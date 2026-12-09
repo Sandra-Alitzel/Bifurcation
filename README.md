@@ -3,7 +3,7 @@
 Proyecto de modelos generativos. El objeto generado es el **diagrama de bifurcación** (equilibrios estables/inestables vs ε∈[0,1500]).
 Basado en Szep, Csikász-Nagy & Dalchau, *Parameter Inference with Bifurcation Diagrams* (NeurIPS 2021, arXiv:2106.04243).
 
-![Foto proyecto](Bifurcation/imagen_b.jpeg)
+![Foto proyecto](imagen_b.jpeg)
 
 
 ## Idea
