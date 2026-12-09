@@ -1,0 +1,340 @@
+/content/Bifurcation/bifurcation_cost.py:129: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return loss, dict(P=np.sort(P.detach().numpy()), E=float(E), logpsi=None if lp is None else float(lp), nP=len(P))
+auditoria de fuga: distancia mediana val->train en theta (unitario) = 0.508
+I 1 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.49
+I 2 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.45
+I 3 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.55
+I 4 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.38
+I 5 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.57
+I 6 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.50
+I 7 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.53
+I 8 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} consistente d_train=0.48
+I 9 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': True, 'latente+Dalchau': True} consistente d_train=0.52
+I 10 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.55
+I 11 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.54
+I 12 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.42
+I 13 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.53
+I 14 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.60
+I 15 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.52
+I 16 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.46
+I 17 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.42
+I 18 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.49
+I 19 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.52
+I 20 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.57
+I 21 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.60
+I 22 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.55
+I 23 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': True, 'latente+Dalchau': True} consistente d_train=0.49
+I 24 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.55
+I 25 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.49
+I 26 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.43
+I 27 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.53
+I 28 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.52
+I 29 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.54
+I 30 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.49
+H 1 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.55
+H 2 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.58
+H 3 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.09
+H 4 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.10
+H 5 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.29
+H 6 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.09
+H 7 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+H 8 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.49
+H 9 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.45
+H 10 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.07
+H 11 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.56
+H 12 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.51
+H 13 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.08
+H 14 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.10
+H 15 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.05
+H 16 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.61
+H 17 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': True, 'latente+Dalchau': True} consistente d_train=0.06
+H 18 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.05
+H 19 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.22
+H 20 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.09
+H 21 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.10
+H 22 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.06
+H 23 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.06
+H 24 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.08
+H 25 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.07
+H 26 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.07
+H 27 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.09
+H 28 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.51
+H 29 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+H 30 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.07
+M 1 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.06
+M 2 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.06
+M 3 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.07
+M 4 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.06
+M 5 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.14
+M 6 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 7 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.05
+M 8 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.04
+M 9 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 10 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.22
+M 11 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.46
+M 12 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 13 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.09
+M 14 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 15 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.17
+M 16 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.17
+M 17 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.18
+M 18 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.17
+M 19 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.55
+M 20 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.05
+M 21 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.15
+M 22 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.14
+M 23 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.08
+M 24 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.05
+M 25 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.08
+M 26 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 27 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.35
+M 28 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.04
+M 29 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 30 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+[I | todas | n=30] aleatorio+Dalchau: 0.30 [0.17,0.48] ; latente (sin refinar): 0.20 [0.10,0.37] ; latente+Dalchau: 0.97 [0.83,0.99]
+[I | consistentes | n=21] aleatorio+Dalchau: 0.29 [0.14,0.50] ; latente (sin refinar): 0.14 [0.05,0.35] ; latente+Dalchau: 1.00 [0.85,1.00]
+[I | lejanas | n=17] aleatorio+Dalchau: 0.35 [0.17,0.59] ; latente (sin refinar): 0.18 [0.06,0.41] ; latente+Dalchau: 0.94 [0.73,0.99]
+[H | todas | n=30] aleatorio+Dalchau: 0.03 [0.01,0.17] ; latente (sin refinar): 0.10 [0.03,0.26] ; latente+Dalchau: 0.23 [0.12,0.41]
+[H | consistentes | n=13] aleatorio+Dalchau: 0.08 [0.01,0.33] ; latente (sin refinar): 0.08 [0.01,0.33] ; latente+Dalchau: 0.23 [0.08,0.50]
+[H | lejanas | n=6] aleatorio+Dalchau: 0.00 [0.00,0.39] ; latente (sin refinar): 0.17 [0.03,0.56] ; latente+Dalchau: 0.17 [0.03,0.56]
+[M | todas | n=30] aleatorio+Dalchau: 0.00 [0.00,0.11] ; latente (sin refinar): 0.03 [0.01,0.17] ; latente+Dalchau: 0.03 [0.01,0.17]
+[M | consistentes | n=3] aleatorio+Dalchau: 0.00 [0.00,0.56] ; latente (sin refinar): 0.00 [0.00,0.56] ; latente+Dalchau: 0.00 [0.00,0.56]
+[M | lejanas | n=1] aleatorio+Dalchau: 0.00 [0.00,0.79] ; latente (sin refinar): 0.00 [0.00,0.79] ; latente+Dalchau: 0.00 [0.00,0.79]
+
+===== Tue Dec  8 06:18:08 2026 :: python evaluate_inverse.py --tareas 30 --starts 6 --iters 100
+
+===== Tue Dec  8 06:18:40 2026 :: python evaluate_inverse.py --tareas 30 --starts 6 --iters 100
+
+===== Tue Dec  8 06:19:25 2026 :: python evaluate_inverse.py --tareas 30 --starts 6 --iters 100
+Traceback (most recent call last):
+  File "/content/Bifurcation/evaluate_inverse.py", line 16, in <module>
+    A = AtlasAPI(); rng = np.random.default_rng(0)
+  File "/content/Bifurcation/atlas_api.py", line 11, in __init__
+    s.m=Atlas(); s.m.load_state_dict(torch.load(ckpt,map_location="cpu")); s.m.eval()
+                                     ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/serialization.py", line 1565, in load
+    with _open_file_like(f, "rb") as opened_file:
+         ~~~~~~~~~~~~~~~^^^^^^^^^
+  File "/usr/local/lib/python3.13/dist-packages/torch/serialization.py", line 795, in _open_file_like
+    return _open_file(name_or_buffer, mode)
+  File "/usr/local/lib/python3.13/dist-packages/torch/serialization.py", line 776, in __init__
+    super().__init__(open(name, mode))  # noqa: SIM115
+                     ~~~~^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'atlas.pt'
+
+===== Tue Dec  8 06:22:12 2026 :: python evaluate_inverse.py --tareas 30 --starts 6 --iters 100
+/content/Bifurcation/bifurcation_cost.py:129: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return loss, dict(P=np.sort(P.detach().numpy()), E=float(E), logpsi=None if lp is None else float(lp), nP=len(P))
+auditoria de fuga: distancia mediana val->train en theta (unitario) = 0.508
+I 1 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.49
+I 2 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.45
+I 3 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.55
+I 4 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.38
+I 5 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.57
+I 6 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.50
+I 7 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.53
+I 8 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} consistente d_train=0.48
+I 9 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': True, 'latente+Dalchau': True} consistente d_train=0.52
+I 10 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.55
+I 11 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.54
+I 12 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.42
+I 13 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.53
+I 14 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.60
+I 15 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.52
+I 16 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.46
+I 17 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.42
+I 18 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.49
+I 19 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.52
+I 20 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.57
+I 21 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.60
+I 22 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.55
+I 23 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': True, 'latente+Dalchau': True} consistente d_train=0.49
+I 24 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.55
+I 25 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.49
+I 26 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.43
+I 27 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.53
+I 28 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.52
+I 29 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.54
+I 30 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.49
+H 1 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.55
+H 2 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.58
+H 3 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.09
+H 4 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.10
+H 5 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.29
+H 6 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.09
+H 7 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+H 8 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.49
+H 9 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.45
+H 10 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.07
+H 11 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.56
+H 12 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.51
+H 13 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.08
+H 14 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.10
+H 15 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.05
+H 16 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.61
+H 17 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': True, 'latente+Dalchau': True} consistente d_train=0.06
+H 18 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.05
+H 19 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.22
+H 20 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.09
+H 21 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.10
+H 22 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.06
+H 23 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.06
+H 24 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.08
+H 25 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.07
+H 26 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.07
+H 27 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.09
+H 28 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.51
+H 29 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+H 30 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.07
+M 1 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.06
+M 2 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.06
+M 3 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.07
+M 4 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.06
+M 5 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.14
+M 6 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 7 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.05
+M 8 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.04
+M 9 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 10 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.22
+M 11 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.46
+M 12 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 13 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.09
+M 14 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 15 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.17
+M 16 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.17
+M 17 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.18
+M 18 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.17
+M 19 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.55
+M 20 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.05
+M 21 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.15
+M 22 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.14
+M 23 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.08
+M 24 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.05
+M 25 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.08
+M 26 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 27 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.35
+M 28 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.04
+M 29 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 30 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+[I | todas | n=30] aleatorio+Dalchau: 0.30 [0.17,0.48] ; latente (sin refinar): 0.20 [0.10,0.37] ; latente+Dalchau: 0.97 [0.83,0.99]
+[I | consistentes | n=21] aleatorio+Dalchau: 0.29 [0.14,0.50] ; latente (sin refinar): 0.14 [0.05,0.35] ; latente+Dalchau: 1.00 [0.85,1.00]
+[I | lejanas | n=17] aleatorio+Dalchau: 0.35 [0.17,0.59] ; latente (sin refinar): 0.18 [0.06,0.41] ; latente+Dalchau: 0.94 [0.73,0.99]
+[H | todas | n=30] aleatorio+Dalchau: 0.03 [0.01,0.17] ; latente (sin refinar): 0.10 [0.03,0.26] ; latente+Dalchau: 0.23 [0.12,0.41]
+[H | consistentes | n=13] aleatorio+Dalchau: 0.08 [0.01,0.33] ; latente (sin refinar): 0.08 [0.01,0.33] ; latente+Dalchau: 0.31 [0.13,0.58]
+[H | lejanas | n=6] aleatorio+Dalchau: 0.00 [0.00,0.39] ; latente (sin refinar): 0.17 [0.03,0.56] ; latente+Dalchau: 0.33 [0.10,0.70]
+[M | todas | n=30] aleatorio+Dalchau: 0.00 [0.00,0.11] ; latente (sin refinar): 0.03 [0.01,0.17] ; latente+Dalchau: 0.03 [0.01,0.17]
+[M | consistentes | n=3] aleatorio+Dalchau: 0.00 [0.00,0.56] ; latente (sin refinar): 0.00 [0.00,0.56] ; latente+Dalchau: 0.00 [0.00,0.56]
+[M | lejanas | n=1] aleatorio+Dalchau: 0.00 [0.00,0.79] ; latente (sin refinar): 0.00 [0.00,0.79] ; latente+Dalchau: 0.00 [0.00,0.79]
+
+===== Tue Dec  8 13:26:25 2026 :: python evaluate_inverse.py --tareas 30 --starts 6 --iters 100
+/content/Bifurcation/bifurcation_cost.py:129: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  return loss, dict(P=np.sort(P.detach().numpy()), E=float(E), logpsi=None if lp is None else float(lp), nP=len(P))
+auditoria de fuga: distancia mediana val->train en theta (unitario) = 0.508
+reanudando: 8 tareas ya hechas
+I 9 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': True, 'latente+Dalchau': True} consistente d_train=0.52
+I 10 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.55
+I 11 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.54
+I 12 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.42
+I 13 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.53
+I 14 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.60
+I 15 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.52
+I 16 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.46
+I 17 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.42
+I 18 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.49
+I 19 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.52
+I 20 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.57
+I 21 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.60
+I 22 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.55
+I 23 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': True, 'latente+Dalchau': True} consistente d_train=0.49
+I 24 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.55
+I 25 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.49
+I 26 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.43
+I 27 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.53
+I 28 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.52
+I 29 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.54
+I 30 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.49
+H 1 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.55
+H 2 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.58
+H 3 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.09
+H 4 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.10
+H 5 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.29
+H 6 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.09
+H 7 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+H 8 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.49
+H 9 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.45
+H 10 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.07
+H 11 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.56
+H 12 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.51
+H 13 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.08
+H 14 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.10
+H 15 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.05
+H 16 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.61
+H 17 / 30 {'aleatorio+Dalchau': True, 'latente (sin refinar)': True, 'latente+Dalchau': True} consistente d_train=0.06
+H 18 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.05
+H 19 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.22
+H 20 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.09
+H 21 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.10
+H 22 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.06
+H 23 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.06
+H 24 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.08
+H 25 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} consistente d_train=0.07
+H 26 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': True} NO-consistente d_train=0.07
+H 27 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.09
+H 28 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.51
+H 29 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+H 30 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.07
+M 1 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.06
+M 2 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.06
+M 3 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': True, 'latente+Dalchau': True} NO-consistente d_train=0.07
+M 4 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.06
+M 5 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.14
+M 6 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 7 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.05
+M 8 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.04
+M 9 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 10 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.22
+M 11 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.46
+M 12 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 13 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.09
+M 14 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 15 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.17
+M 16 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.17
+M 17 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.18
+M 18 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.17
+M 19 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.55
+M 20 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.05
+M 21 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.15
+M 22 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.14
+M 23 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.08
+M 24 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.05
+M 25 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} consistente d_train=0.08
+M 26 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 27 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.35
+M 28 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.04
+M 29 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+M 30 / 30 {'aleatorio+Dalchau': False, 'latente (sin refinar)': False, 'latente+Dalchau': False} NO-consistente d_train=0.07
+[I | todas | n=30] aleatorio+Dalchau: 0.30 [0.17,0.48] ; latente (sin refinar): 0.20 [0.10,0.37] ; latente+Dalchau: 0.93 [0.79,0.98]
+[I | consistentes | n=21] aleatorio+Dalchau: 0.29 [0.14,0.50] ; latente (sin refinar): 0.14 [0.05,0.35] ; latente+Dalchau: 0.95 [0.77,0.99]
+[I | lejanas | n=17] aleatorio+Dalchau: 0.35 [0.17,0.59] ; latente (sin refinar): 0.18 [0.06,0.41] ; latente+Dalchau: 0.88 [0.66,0.97]
+[H | todas | n=30] aleatorio+Dalchau: 0.03 [0.01,0.17] ; latente (sin refinar): 0.10 [0.03,0.26] ; latente+Dalchau: 0.30 [0.17,0.48]
+[H | consistentes | n=13] aleatorio+Dalchau: 0.08 [0.01,0.33] ; latente (sin refinar): 0.08 [0.01,0.33] ; latente+Dalchau: 0.38 [0.18,0.64]
+[H | lejanas | n=6] aleatorio+Dalchau: 0.00 [0.00,0.39] ; latente (sin refinar): 0.17 [0.03,0.56] ; latente+Dalchau: 0.33 [0.10,0.70]
+[M | todas | n=30] aleatorio+Dalchau: 0.00 [0.00,0.11] ; latente (sin refinar): 0.03 [0.01,0.17] ; latente+Dalchau: 0.03 [0.01,0.17]
+[M | consistentes | n=3] aleatorio+Dalchau: 0.00 [0.00,0.56] ; latente (sin refinar): 0.00 [0.00,0.56] ; latente+Dalchau: 0.00 [0.00,0.56]
+[M | lejanas | n=1] aleatorio+Dalchau: 0.00 [0.00,0.79] ; latente (sin refinar): 0.00 [0.00,0.79] ; latente+Dalchau: 0.00 [0.00,0.79]
+
+===== Tue Dec  8 14:57:35 2026 :: python evaluate_inverse.py --tareas 30 --starts 6 --iters 100
+auditoria de fuga: distancia mediana val->train en theta (unitario) = 0.508
+reanudando: 90 tareas ya hechas
+[I | todas | n=30] aleatorio+Dalchau: 0.30 [0.17,0.48] ; latente (sin refinar): 0.20 [0.10,0.37] ; latente+Dalchau: 0.93 [0.79,0.98]
+[I | consistentes | n=21] aleatorio+Dalchau: 0.29 [0.14,0.50] ; latente (sin refinar): 0.14 [0.05,0.35] ; latente+Dalchau: 0.95 [0.77,0.99]
+[I | lejanas | n=17] aleatorio+Dalchau: 0.35 [0.17,0.59] ; latente (sin refinar): 0.18 [0.06,0.41] ; latente+Dalchau: 0.88 [0.66,0.97]
+[H | todas | n=30] aleatorio+Dalchau: 0.03 [0.01,0.17] ; latente (sin refinar): 0.10 [0.03,0.26] ; latente+Dalchau: 0.30 [0.17,0.48]
+[H | consistentes | n=13] aleatorio+Dalchau: 0.08 [0.01,0.33] ; latente (sin refinar): 0.08 [0.01,0.33] ; latente+Dalchau: 0.38 [0.18,0.64]
+[H | lejanas | n=6] aleatorio+Dalchau: 0.00 [0.00,0.39] ; latente (sin refinar): 0.17 [0.03,0.56] ; latente+Dalchau: 0.33 [0.10,0.70]
+[M | todas | n=30] aleatorio+Dalchau: 0.00 [0.00,0.11] ; latente (sin refinar): 0.03 [0.01,0.17] ; latente+Dalchau: 0.03 [0.01,0.17]
+[M | consistentes | n=3] aleatorio+Dalchau: 0.00 [0.00,0.56] ; latente (sin refinar): 0.00 [0.00,0.56] ; latente+Dalchau: 0.00 [0.00,0.56]
+[M | lejanas | n=1] aleatorio+Dalchau: 0.00 [0.00,0.79] ; latente (sin refinar): 0.00 [0.00,0.79] ; latente+Dalchau: 0.00 [0.00,0.79]

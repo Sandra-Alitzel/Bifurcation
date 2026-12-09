@@ -17,7 +17,7 @@ R["retrieval_theta_a_diagrama_acc@1"] = float(h1.mean()); R["retrieval_acc@1_ic9
 R["val_zone_acc_ic95"] = wilson(int((zp.argmax(1) == A.Z[v]).sum()), int(v.sum()))
 kn = KNeighborsClassifier(10).fit(mu[~v], A.Z[~v]); R["knn10_pureza_zona_val"] = float((kn.predict(mu[v]) == A.Z[v]).mean())
 R["knn10_por_zona"] = {NAMES[z]: float((kn.predict(mu[v & (A.Z == k)]) == k).mean()) for k, z in enumerate(ZONES) if (v & (A.Z == k)).any()}
-# R2(theta) es una metrica enganosa (no identificabilidad: muchos theta -> mismo diagrama). Metrica funcional: ¿el theta decodificado REPRODUCE el diagrama (zona y ubicaciones de bifurcacion) segun tu clasificador?
+# R2(theta) es una metrica enganosa (no identificabilidad: muchos theta -> mismo diagrama). Metrica funcional: ¿el theta decodificado REPRODUCE el diagrama (zona y ubicaciones de bifurcacion) segun el clasificador?
 R["reproduccion_de_diagrama"] = {}
 for k_, zn_ in [(ZIDX["E"], "Equilibrio"), (ZIDX["I"], "Isola"), (ZIDX["H"], "Hongo"), (ZIDX["M"], "Multiest.")]:
     ix = np.nonzero(v & (A.Z == k_))[0][:200]

@@ -1,6 +1,6 @@
 """Diseno inverso: ¿ayuda la propuesta del espacio latente? Sobre diagramas de VALIDACION (D = ubicaciones de bifurcacion de un theta conocido):
   (a) multi-start aleatorio + refinamiento de Dalchau  |  (b) solo propuesta del latente p(z|D)  |  (c) propuesta + refinamiento
-METRICA UNICA (igual para los tres metodos): el theta final se valida con TU CLASIFICADOR; exito = mismo numero de bifurcaciones y
+METRICA UNICA (igual para los tres metodos): el theta final se valida con el clasificador; exito = mismo numero de bifurcaciones y
 max|D_clasificador - D| <= tol. (La metrica interna del optimizador, basada en el buscador de pliegues, se reporta aparte como 'exito_interno'.)
 Reporta Wilson 95 %, prueba de signos apareada, y subconjuntos: todas / consistentes (el buscador de pliegues recupera D desde theta real) /
 lejanas (tareas cuyo theta esta lejos de todo theta de entrenamiento -> auditoria de fuga de datos).

@@ -1,6 +1,6 @@
-"""Constantes del problema + simulador/clasificador de REEMPLAZO (stand-in) + gancho a tu clasificador.
+"""Constantes del problema + simulador/clasificador de REEMPLAZO (stand-in) + gancho a el clasificador.
 
-Contrato (lo implementa my_classifier.py con TU clasificador):
+Contrato (lo implementa my_classifier.py con el clasificador):
   classify_batch(theta[N,14]) -> dict(zone[N], width[N], neck[N], diagram[N,2,64,64])
   equilibria_batch(theta[N,14]) -> lista de N arreglos [M,3] = (eps, B, estable) sobre la malla eps = 0,10,...,1500
   analyze_batch(theta[N,14])   -> dict(zone,width,neck,spec[N,6],diagram,eq)   (todo en una pasada)
@@ -24,7 +24,7 @@ N_B = 256
 ZONES = ["E","I","H","M","N"]
 ZIDX = {z:i for i,z in enumerate(ZONES)}
 IMG = 64                                      # diagrama como imagen: x=eps, y=log10(B+1)
-LOGB_MAX = 3.5                                # log10(2001)=3.30 (X_MAX=2000 de tu clasificador)
+LOGB_MAX = 3.5                                # log10(2001)=3.30 (X_MAX=2000 de el clasificador)
 
 def to_theta(u):  return np.exp(LOGLO + np.asarray(u)*(LOGHI-LOGLO))     # [0,1]^14 -> parametros
 def to_unit(theta): return (np.log(theta)-LOGLO)/(LOGHI-LOGLO)
@@ -80,12 +80,12 @@ def classify_batch_standin(theta, chunk=64):
     r=analyze_batch_standin(theta,chunk); r.pop("eq"); return r
 def equilibria_batch_standin(theta, chunk=64): return analyze_batch_standin(theta,chunk)["eq"]
 
-# ---- regimen valido: B <= (gb0+gb1)/kb  =>  si ese tope <= X_CAP la malla en x de tu clasificador cubre TODOS los equilibrios ----
+# ---- regimen valido: B <= (gb0+gb1)/kb  =>  si ese tope <= X_CAP la malla en x de el clasificador cubre TODOS los equilibrios ----
 X_CAP = 2000.0
 def valid_mask(theta):
     th=np.atleast_2d(theta); return (th[:,9]+th[:,10])/th[:,11] <= X_CAP
 
-# ====================== GANCHO A TU CLASIFICADOR (my_classifier.py) ======================
+# ====================== GANCHO A el clasificador (my_classifier.py) ======================
 classify_batch=classify_batch_standin; analyze_batch=analyze_batch_standin; equilibria_batch=equilibria_batch_standin
 EXTERNAL=False; EXTERNAL_ERROR=None; _mc=None
 try:

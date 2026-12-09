@@ -1,9 +1,9 @@
-"""Adaptador de TU clasificador (classifier.py + dynamics.py) al contrato del proyecto.
+"""Adaptador de el clasificador (classifier.py + dynamics.py) al contrato del proyecto.
 
 Requiere que `classifier.py` y `dynamics.py` (los tuyos) esten en esta carpeta o en el PYTHONPATH.
 Usa las funciones internas de classifier.py (_raices_lote, _resultado, _stack_params, _deltas) para
 obtener en UNA pasada: zona, ancho de Isola, cuello del Hongo, diagrama (2x64x64) y la nube de equilibrios.
-Los umbrales y reglas de zona son exactamente los de tu clasificador.
+Los umbrales y reglas de zona son exactamente los de el clasificador.
 """
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))

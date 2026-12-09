@@ -1,7 +1,7 @@
-"""Genera el dataset con TU clasificador (o el stand-in): muestreo log-uniforme en la caja extendida +
+"""Genera el dataset con el clasificador (o el stand-in): muestreo log-uniforme en la caja extendida +
 refinamiento local alrededor de zonas raras (cuotas por zona). Guarda: parametros, zona, ancho de Isola, cuello de Hongo,
 diagrama 2x64x64 y 'spec' (ubicaciones de bifurcacion, para el prior condicional p(z|D)).
-Solo se muestrean parametros con (gb0+gb1)/kb <= X_MAX (=2000 de tu clasificador): B no puede exceder ese tope, asi la malla de tu
+Solo se muestrean parametros con (gb0+gb1)/kb <= X_MAX (=2000 de el clasificador): B no puede exceder ese tope, asi la malla de tu
 clasificador cubre todos los equilibrios y las etiquetas no se truncan.
 Reanudable: tras cada ronda guarda dataset_partial.npz (escritura atomica); si existe, continua desde la ultima ronda completada
 (--fresh lo ignora). Uso: python build_dataset.py [--quick] [--fresh]"""

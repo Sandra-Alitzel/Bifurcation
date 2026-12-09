@@ -1,4 +1,4 @@
-"""Verifica que tu clasificador cumple el contrato. Uso: python check_classifier.py
+"""Verifica que el clasificador cumple el contrato. Uso: python check_classifier.py
 (con el mock:  PYTHONPATH=tests/mock python check_classifier.py)"""
 import numpy as np, time, sim
 from sim import *

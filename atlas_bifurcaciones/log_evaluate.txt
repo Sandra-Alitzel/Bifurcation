@@ -1,0 +1,97 @@
+{
+ "val_zone_acc": 0.7033333333333334,
+ "val_theta_R2": 0.18941974639892578,
+ "retrieval_theta_a_diagrama_acc@1": 0.407,
+ "retrieval_acc@1_ic95": [
+  0.37696260515879254,
+  0.43774919797827616
+ ],
+ "retrieval_acc@5": 0.64,
+ "retrieval_acc@5_ic95": [
+  0.6097656739752435,
+  0.6691627944205671
+ ],
+ "val_zone_acc_ic95": [
+  0.6834392042138728,
+  0.7224848919728364
+ ],
+ "knn10_pureza_zona_val": 0.8995238095238095,
+ "knn10_por_zona": {
+  "Equilibrio": 0.9257142857142857,
+  "Isola": 0.8540983606557377,
+  "Hongo": 0.8620689655172413,
+  "Multiest.": 0.9368029739776952,
+  "Otro": 0.9655172413793104
+ },
+ "reproduccion_de_diagrama": {
+  "Equilibrio": {
+   "n": 200,
+   "misma_zona": 0.71,
+   "misma_zona_ic95": [
+    0.6436239464268834,
+    0.7684607310874219
+   ],
+   "mismo_numero_de_bifurcaciones": 0.71,
+   "error_mediano_ubicacion_eps": null,
+   "frac_dentro_de_15eps": null
+  },
+  "Isola": {
+   "n": 200,
+   "misma_zona": 0.755,
+   "misma_zona_ic95": [
+    0.6909563161285153,
+    0.809432220853141
+   ],
+   "mismo_numero_de_bifurcaciones": 0.755,
+   "error_mediano_ubicacion_eps": 48.0,
+   "frac_dentro_de_15eps": 0.18543046357615894
+  },
+  "Hongo": {
+   "n": 200,
+   "misma_zona": 0.38,
+   "misma_zona_ic95": [
+    0.3155889366123922,
+    0.4489341048080049
+   ],
+   "mismo_numero_de_bifurcaciones": 0.38,
+   "error_mediano_ubicacion_eps": 83.0,
+   "frac_dentro_de_15eps": 0.039473684210526314
+  },
+  "Multiest.": {
+   "n": 200,
+   "misma_zona": 0.02,
+   "misma_zona_ic95": [
+    0.007804300176394188,
+    0.050287865505193874
+   ],
+   "mismo_numero_de_bifurcaciones": 0.02,
+   "error_mediano_ubicacion_eps": 108.99996948242188,
+   "frac_dentro_de_15eps": 0.0
+  }
+ },
+ "caminos_H_a_I_diferencia_cambios_latente_menos_recta": {
+  "media": 0.165,
+  "ic95": [
+   -0.165,
+   0.485
+  ],
+  "nota": "<0: el latente cruza menos fronteras que la recta en theta; IC que contiene 0 = sin evidencia de diferencia"
+ },
+ "caminos_H_a_I": {
+  "n_caminos": 200,
+  "cambios_de_zona_latente": 2.025,
+  "cambios_de_zona_recta_theta": 1.86,
+  "terminan_en_I_latente": 0.73,
+  "terminan_en_I_recta": 1.0,
+  "pasan_por_M_o_N_latente": 0.105,
+  "pasan_por_M_o_N_recta": 0.155
+ },
+ "sonda_lineal_ancho_Isola": {
+  "R2_val": 0.7507610321044922,
+  "spearman_val": 0.6966421175600537
+ },
+ "sonda_lineal_cuello_Hongo": {
+  "R2_val": 0.7625482082366943,
+  "spearman_val": 0.7852137182573945
+ }
+}

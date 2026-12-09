@@ -1,0 +1,17 @@
+dispositivo cpu
+4 {'rec': 16.057, 'kl': 40.883, 'th': 0.058, 'zone': 0.53, 'clip': 1.921, 'spec': 0.563} val: zona=0.819 R2(theta)=0.215 | retrieval diag->theta @1=0.15 @5=0.38 (de 1000) 442s
+8 {'rec': 6.503, 'kl': 38.75, 'th': 0.055, 'zone': 0.288, 'clip': 1.132, 'spec': 0.524} val: zona=0.897 R2(theta)=0.243 | retrieval diag->theta @1=0.24 @5=0.50 (de 1000) 881s
+12 {'rec': 4.566, 'kl': 35.976, 'th': 0.053, 'zone': 0.192, 'clip': 0.709, 'spec': 0.43} val: zona=0.943 R2(theta)=0.272 | retrieval diag->theta @1=0.31 @5=0.58 (de 1000) 1324s
+16 {'rec': 3.822, 'kl': 35.748, 'th': 0.051, 'zone': 0.146, 'clip': 0.541, 'spec': 0.386} val: zona=0.939 R2(theta)=0.285 | retrieval diag->theta @1=0.35 @5=0.61 (de 1000) 1764s
+20 {'rec': 3.407, 'kl': 35.373, 'th': 0.049, 'zone': 0.121, 'clip': 0.456, 'spec': 0.349} val: zona=0.946 R2(theta)=0.304 | retrieval diag->theta @1=0.44 @5=0.67 (de 1000) 2203s
+24 {'rec': 3.12, 'kl': 35.405, 'th': 0.048, 'zone': 0.101, 'clip': 0.404, 'spec': 0.321} val: zona=0.953 R2(theta)=0.300 | retrieval diag->theta @1=0.39 @5=0.63 (de 1000) 2645s
+28 {'rec': 2.82, 'kl': 35.258, 'th': 0.046, 'zone': 0.088, 'clip': 0.374, 'spec': 0.297} val: zona=0.963 R2(theta)=0.313 | retrieval diag->theta @1=0.47 @5=0.67 (de 1000) 3084s
+32 {'rec': 2.605, 'kl': 35.403, 'th': 0.045, 'zone': 0.077, 'clip': 0.333, 'spec': 0.28} val: zona=0.965 R2(theta)=0.303 | retrieval diag->theta @1=0.48 @5=0.70 (de 1000) 3526s
+36 {'rec': 2.446, 'kl': 35.388, 'th': 0.044, 'zone': 0.069, 'clip': 0.308, 'spec': 0.27} val: zona=0.967 R2(theta)=0.314 | retrieval diag->theta @1=0.51 @5=0.71 (de 1000) 3965s
+40 {'rec': 2.305, 'kl': 35.553, 'th': 0.042, 'zone': 0.062, 'clip': 0.28, 'spec': 0.26} val: zona=0.965 R2(theta)=0.312 | retrieval diag->theta @1=0.51 @5=0.71 (de 1000) 4406s
+44 {'rec': 2.124, 'kl': 35.609, 'th': 0.041, 'zone': 0.057, 'clip': 0.269, 'spec': 0.248} val: zona=0.969 R2(theta)=0.312 | retrieval diag->theta @1=0.53 @5=0.73 (de 1000) 4846s
+48 {'rec': 1.995, 'kl': 35.736, 'th': 0.04, 'zone': 0.05, 'clip': 0.258, 'spec': 0.243} val: zona=0.970 R2(theta)=0.312 | retrieval diag->theta @1=0.54 @5=0.74 (de 1000) 5286s
+52 {'rec': 1.893, 'kl': 35.782, 'th': 0.039, 'zone': 0.047, 'clip': 0.247, 'spec': 0.233} val: zona=0.971 R2(theta)=0.312 | retrieval diag->theta @1=0.55 @5=0.74 (de 1000) 5727s
+56 {'rec': 1.837, 'kl': 35.739, 'th': 0.039, 'zone': 0.046, 'clip': 0.238, 'spec': 0.228} val: zona=0.972 R2(theta)=0.314 | retrieval diag->theta @1=0.54 @5=0.75 (de 1000) 6167s
+60 {'rec': 1.823, 'kl': 35.737, 'th': 0.038, 'zone': 0.044, 'clip': 0.236, 'spec': 0.227} val: zona=0.971 R2(theta)=0.313 | retrieval diag->theta @1=0.55 @5=0.76 (de 1000) 6609s
+guardado atlas.pt

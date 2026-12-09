@@ -7,7 +7,7 @@ Costo:  L = E(theta, D) - (|D| - |P|) log(Psi)  (+ penalizacion de regimen valid
   Psi= integral de la medida de bifurcacion phi = 1/(1+|det J / (d detJ/ds)|) sobre la curva de equilibrios F=0 (s = longitud de arco).
 Gradiente de la ubicacion de cada fold por el TEOREMA DE LA FUNCION IMPLICITA (sin derivar a traves del solver):
   d(eps*)/d(theta) = -[ (dG/d(x,eps))^-1 dG/dtheta ]_eps ,  implementado con autograd evaluando G(z*, theta) con z* fija.
-El solver (aqui: la malla de tu clasificador + Newton sobre G) solo se usa en el paso hacia delante.
+El solver (aqui: la malla de el clasificador + Newton sobre G) solo se usa en el paso hacia delante.
 Aproximacion respecto al articulo: Psi se evalua en los puntos de la curva muestreados por el clasificador (malla eps de paso 10) y
 NO incluye el termino de deformacion del dominio (Leibniz); sirve como recocido heuristico hacia regimenes con bifurcaciones.
 """
@@ -51,7 +51,7 @@ def _roots_at(Fv, d, xs, k):
     return (x0-f0*(x1-x0)/(f1-f0)).numpy(), (d[k, j] < 0).numpy()
 
 def fold_guesses(theta, d_eps=2.0, nx=600):
-    """Barrido fino de F en (eps, x) (paso de eps como el de tu clasificador). Donde cambia el NUMERO TOTAL de raices
+    """Barrido fino de F en (eps, x) (paso de eps como el de el clasificador). Donde cambia el NUMERO TOTAL de raices
     (en 2) nace/muere un par (estable,inestable) = un fold. El par nuevo se identifica ALINEANDO las raices de ambos lados
     (el par que, al quitarlo, deja las raices restantes emparejadas con las del otro lado). Devuelve [(x0, eps0)]."""
     th = torch.as_tensor(theta, dtype=torch.float64).detach(); ev, xs = _grid(d_eps, nx)

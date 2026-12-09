@@ -10,13 +10,20 @@ NAMES = {"E":"Equilibrio","I":"Isola","H":"Hongo","M":"Multiestabilidad","N":"Ot
 COL = {"E":"#999999","I":"#2ca02c","H":"#d62728","M":"#9467bd","N":"#ff7f0e"}
 ZCH = [(f"{NAMES[z]} ({z})", z) for z in ZONES]
 _api = None
+HERE = os.path.dirname(os.path.abspath(__file__))
+def model_paths():
+    """(atlas.pt, dataset.npz) del mismo directorio: el del proyecto o atlas_bifurcaciones/ (descarga de Drive); None si faltan."""
+    for d in (HERE, os.path.join(HERE, "atlas_bifurcaciones")):
+        ps = os.path.join(d, "atlas.pt"), os.path.join(d, "dataset.npz")
+        if all(map(os.path.exists, ps)): return ps
+    return None
 def api():
     global _api
     if _api is None:
-        if not (os.path.exists("atlas.pt") and os.path.exists("dataset.npz")): raise gr.Error("Falta el modelo: python build_dataset.py && python train.py (ver README).")
-        from atlas_api import AtlasAPI; _api = AtlasAPI()
+        if not have_model(): raise gr.Error("Falta el modelo: python build_dataset.py && python train.py (ver README).")
+        from atlas_api import AtlasAPI; _api = AtlasAPI(*model_paths())
     return _api
-def have_model(): return os.path.exists("atlas.pt") and os.path.exists("dataset.npz")
+def have_model(): return model_paths() is not None
 zname = lambda i: NAMES[ZONES[int(i)]]
 def verdict(u): r = classify_batch(np.atleast_2d(to_theta(np.clip(u, 0, 1)))); return int(r["zone"][0]), float(r["width"][0]), float(r["neck"][0])
 def sliders_to_theta(f): return np.clip(BASE*np.array([10**x if not IS_EXP[i] else 4**x for i, x in enumerate(f)]), LO, HI)
@@ -106,8 +113,8 @@ def retrieve(zone, idx):
     return fig, "| parámetro | real | decodificado | recuperado (contrastivo) |\n|---|---|---|---|\n"+"\n".join(f"| {n} | {a:.4g} | {b:.4g} | {c:.4g} |" for n, a, b, c in zip(PARAM_NAMES, tth, thh, tj))
 
 with gr.Blocks(title="Espacio latente de diagramas de bifurcación I1-FFL") as demo:
-    gr.Markdown("# Espacio latente de diagramas de bifurcación (I1-FFL)\n"+("✅ Usando **tu clasificador** (`my_classifier.py`).\n" if sim.EXTERNAL else f"⚠️ **Modo stand-in** ({sim.EXTERNAL_ERROR}).\n")
-        +"Un **VAE** aprende el espacio latente de los diagramas (con codificador de parámetros **contrastivo** y prior condicional p(z|D)); el **diseño inverso** usa el costo diferenciable de Szep, Csikász-Nagy y Dalchau (2021). Tu clasificador es el juez de todo.")
+    gr.Markdown("# Espacio latente de diagramas de bifurcación (I1-FFL)\n"+("✅ Usando **el clasificador** (`my_classifier.py`).\n" if sim.EXTERNAL else f"⚠️ **Modo stand-in** ({sim.EXTERNAL_ERROR}).\n")
+        +"Un **VAE** aprende el espacio latente de los diagramas (con codificador de parámetros **contrastivo** y prior condicional p(z|D)); el **diseño inverso** usa el costo diferenciable de Szep, Csikász-Nagy y Dalchau (2021). el clasificador es el juez de todo.")
     with gr.Tab("1 · Explorador del simulador"):
         gr.Markdown("Mueve los 14 parámetros (log respecto al valor base; exponentes de Hill en pasos ×4). **Alimenta la pestaña 2 (inicio 'sliders').** No requiere modelo.")
         with gr.Row():
