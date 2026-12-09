@@ -1,0 +1,62 @@
+ATLAS LATENTE DE DIAGRAMAS DE BIFURCACIÓN — GUION DE NARRACIÓN
+Formato: vertical 1080x1920, 30 fps. Duración total: 67 s.
+Ritmo: pausado, ~2,6 palabras por segundo. Sin música con letra.
+Los tiempos entre corchetes son los del video; los cortes de subtítulo
+están marcados con "/" (coinciden con SUBS en atlas_latente.py).
+
+──────────────────────────────────────────────────────────────
+ESCENA 1 · CONTEXTO · 00:00 – 00:08 (8 s)
+──────────────────────────────────────────────────────────────
+[00:00] Un biólogo ajusta catorce parámetros de un circuito génico /
+[00:03] y quiere un comportamiento concreto. /
+[00:05] ¿Hacia dónde girar las perillas?
+
+──────────────────────────────────────────────────────────────
+ESCENA 2 · DEL DIAGRAMA AL TENSOR · 00:08 – 00:18 (10 s)
+──────────────────────────────────────────────────────────────
+[00:08.0] El diagrama se convierte en un tensor: /
+[00:11.4] una capa para los equilibrios estables, otra para los inestables, /
+[00:13.8] en una malla de sesenta y cuatro por sesenta y cuatro.
+
+──────────────────────────────────────────────────────────────
+ESCENA 3 · EL CODIFICADOR · 00:18 – 00:28 (10 s)
+──────────────────────────────────────────────────────────────
+[00:18.0] El codificador comprime la imagen capa por capa /
+[00:21.8] y, en lugar de un punto, produce una distribución: /
+[00:23.8] una media y una dispersión.
+(00:24.5 – 00:28: sin voz; aparecen z = μ + σ ⊙ ε, el dado y el punto z)
+
+──────────────────────────────────────────────────────────────
+ESCENA 4 · EL ESPACIO LATENTE · 00:28 – 00:36 (8 s)
+──────────────────────────────────────────────────────────────
+[00:28.0] Los diagramas parecidos quedan cerca. /
+[00:31.4] Moverse en este mapa es transformar un comportamiento en otro.
+
+──────────────────────────────────────────────────────────────
+ESCENA 5 · DECODIFICADOR Y SALIDAS · 00:36 – 00:44 (8 s)
+──────────────────────────────────────────────────────────────
+[00:36.0] Del mismo punto salen tres lecturas: /
+[00:39.0] el diagrama, los catorce parámetros y la zona.
+
+──────────────────────────────────────────────────────────────
+ESCENA 6 · PEDIR UN DIAGRAMA POR SUS BIFURCACIONES · 00:44 – 00:55 (11 s)
+──────────────────────────────────────────────────────────────
+[00:44.0] Otras dos entradas se alinean con el mismo espacio: /
+[00:46.6] los parámetros y las bifurcaciones que queremos. /
+[00:49.6] Basta indicar dónde deben estar para obtener una región de candidatos.
+
+──────────────────────────────────────────────────────────────
+ESCENA 7 · DISEÑO INVERSO Y CIERRE · 00:55 – 01:07 (12 s)
+──────────────────────────────────────────────────────────────
+[00:55.0] El modelo propone dónde buscar y el refinamiento termina el trabajo: /
+[01:00.3] en diagramas con isola resolvió veintiocho de treinta tareas, /
+[01:03.3] contra nueve con inicios aleatorios.
+(01:05 – 01:07: título final "Atlas latente de diagramas de bifurcación", sin voz)
+
+──────────────────────────────────────────────────────────────
+NOTAS PARA LOCUCIÓN / TTS
+- "ε" se lee "épsilon"; "θ" se lee "theta" (ninguno aparece en la voz, solo en pantalla).
+- "isola" se pronuncia "ísola".
+- "Dalchau" no se pronuncia en la voz (solo aparece en pantalla).
+- Si la voz queda más larga o más corta, cambia DUR y los tiempos de SUBS
+  al inicio de atlas_latente.py; las animaciones esperan a esos tiempos.
